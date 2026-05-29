@@ -1,4 +1,4 @@
-# HTTP 与 Web 服务
+﻿# HTTP 与 Web 服务
 
 Go 标准库的 `net/http` 足够构建中小型 Web 服务。学习阶段先用标准库，理解 HTTP 的核心流程，再根据项目需要选择框架。
 
@@ -17,7 +17,7 @@ Go 标准库的 `net/http` 足够构建中小型 Web 服务。学习阶段先用
 - 实现优雅关闭。
 - 使用 `httptest` 测 handler。
 
-延伸阅读：[[27-HTTP API设计与服务端工程]]
+延伸阅读：[27-HTTP API设计与服务端工程](./27-HTTP%20API设计与服务端工程.md)
 
 ## 第一个 HTTP 服务
 
